@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My To-Do List </h1>
+            <p>Atur kegiatanmu dan selesaikan satu per satu!</p>
+        </header>
+        <div class="input-area">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Mau mengerjakan apa hari ini?"
+            >
+            <button id="addButton">Tambah +</button>
+        </div>
+        <p id="message"></p>
+        <div class="task-info">
+            <h2>Daftar Tugas</h2>
+            <span id="taskCount">0 tugas</span>
+        </div>
+        <ul id="taskList"></ul>
+        <footer>
+            <p>Made with  by Kiaa</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
